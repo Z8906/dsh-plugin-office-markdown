@@ -567,7 +567,7 @@ def main() -> int:
     ext = os.path.splitext(src)[1].lower()
     if ext in UNSUPPORTED:
         print(
-            "[fallback] 不支持 %s；请安装 MarkItDown（uvx markitdown / pip install \"markitdown[all]\"）后重试。"
+            "[fallback] 兜底转换器不处理 %s。若本机已配置 MarkItDown，请先确认它支持该格式；MarkItDown 同样不支持的旧版 / 开放文档格式，请先用 Office 或 LibreOffice 另存为 .docx / .xlsx / .pptx。"
             % UNSUPPORTED[ext],
             file=sys.stderr,
         )
