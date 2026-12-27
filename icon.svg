@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Office to Markdown">
+  <rect x="5" y="7" width="34" height="46" rx="5" fill="#2f6feb"/>
+  <path d="M39 7h10a5 5 0 0 1 5 5v11L39 15z" fill="#8fb4ff"/>
+  <path d="M13 21h18M13 29h18M13 37h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="45" cy="45" r="13" fill="#0f9d58"/>
+  <path d="M45 38v13m0 0-6-6m6 6 6-6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

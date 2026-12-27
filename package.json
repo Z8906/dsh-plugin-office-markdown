@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-office-markdown",
-  "version": "1.2.9",
-  "description": "DeepSeek Harness（DSH）bundle 插件：在模型读取工作区里的 Office / PDF 文件之前，用 Microsoft MarkItDown 自动把它们转成 Markdown，转换结果写在源文件旁边，因此进入上下文的只是一个 .md 路径。产物完整保留、绝不裁剪，同时返回字节数、行数、token 估算与标题结构索引，并给出「先看结构、再用 grep 定位」的读取策略；支持一次调用批量转换多个文件或整个目录。内置设置页可以检查本机的 Python 环境、按需一键配置或卸载 MarkItDown，也可以直接试转一个文件确认转换链真的可用。在 DSH 里卸载本插件时，会连同它自己记录过的 Python 环境一起清理干净。",
+  "version": "1.3.0",
+  "description": "DeepSeek Harness（DSH）插件：模型读工作区里的 Office / PDF 文件时，先用 MarkItDown 转成 Markdown，只把 .md 路径、体积、行数、token 估算与标题结构索引交给模型，正文按需读取 —— 不进上下文的全文，省 token。产物写在源文件旁边、完整保留不裁剪；支持批量与整个目录。内置设置页可检查本机 Python 环境、一键配置或卸载 MarkItDown。读内容用它，创建 / 编辑 / 导出请用 office 与 document_* 工具。",
   "license": "MIT",
   "author": "Z8906",
   "repository": {
@@ -17,11 +17,16 @@
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib",
     "cordis.patch.yml",
+    "locale",
+    "docs/DETAIL.md",
+    "icon.svg",
     "README.md"
   ],
   "dsh": {

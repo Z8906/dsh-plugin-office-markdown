@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Office to Markdown",
+    "description": "Converts Office and PDF files to Markdown before the model reads them, putting only the .md path and outline in context instead of the full text. Use it for reading; use the office and document_* tools to create, edit, or export.",
+    "detail": "docs/DETAIL.md"
+  }
+}

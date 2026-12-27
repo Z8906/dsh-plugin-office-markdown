@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Office 转 Markdown",
+    "description": "模型读 Office / PDF 文件前先转成 Markdown，只把 .md 路径与结构索引放进上下文，不注入全文，省 token。读内容用它；创建、编辑、导出请用 office 与 document_* 工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}
